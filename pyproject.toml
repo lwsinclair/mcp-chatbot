@@ -1,0 +1,28 @@
+[project]
+name = "mcp-chatbot"
+version = "0.1.0"
+description = "A command-line research chatbot using Claude and arXiv"
+authors = [
+  { name="Your Name", email="you@example.com" },
+]
+requires-python = ">=3.10"
+dependencies = [
+  "anthropic>=0.51.0",
+  "arxiv>=2.2.0",
+  "loguru>=0.7.2",
+  "python-dotenv>=1.0.0",
+  "mcp>=1.9.0",
+  "nest-asyncio>=1.6.0",
+  "typer>=0.9.0",
+  "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "coverage", "ruff", "pytest-asyncio"]
+
+[project.scripts]
+mcp-chatbot = "mcp_chatbot.cli:app"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
