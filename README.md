@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/mctrinh-mcp-chatbot-badge.png)](https://mseep.ai/app/mctrinh-mcp-chatbot)
+
 # mcp-chatbot
 
 A modular, async research assistant that combines **Anthropic Claude 3** with the **Model Context Protocol (MCP)**, delivering on‐demand literature search and summarisation for academics and engineers.
